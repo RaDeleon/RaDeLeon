@@ -131,7 +131,7 @@ These are independent projects at different stages of development. Release pages
 I write about implementation decisions, measurement limits, and what I learned while building.
 
 <!-- writing:start -->
-- [Claude Pocket Checker: checking the model before sending the prompt](https://angelodeleon.com/writing/checking-the-model-before-sending-the-prompt/)
+- [Claude Desktop model advice — building Pocket Checker](https://angelodeleon.com/writing/checking-the-model-before-sending-the-prompt/)
 - [Claude Browser Accountant: counting what the browser can actually see](https://angelodeleon.com/writing/counting-claude-without-inventing-the-bill/)
 - [BrowserAI DUO beyond the browser: one agent for the whole job](https://angelodeleon.com/writing/browserai-duo-beyond-the-browser/)
 - [Why I Built Overkill AI Check](https://angelodeleon.com/writing/why-i-built-overkill-ai-check/)
